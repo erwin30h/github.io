@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Certificate Verification</title>
+  <meta http-equiv="refresh" content="0">
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+
+    if (id) {
+      const target =
+        "https://script.google.com/macros/s/AKfycbweE4yscVWt6pQdTH3JV0_WE0LOGHOZwzzu7QNtJOr29zcxcnY6C30SwijnoeiZkla8/exec?id=" +
+        encodeURIComponent(id);
+      window.location.replace(target);
+    } else {
+      document.body.innerHTML =
+        "<h3>Certificate ID not provided</h3>";
+    }
+  </script>
+</head>
+<body>
+  <p>Redirecting…</p>
+</body>
+</html>
